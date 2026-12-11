@@ -1,5 +1,5 @@
 # interfaces_e_games_2_juan
-Repositório para o desenvolvimento das atividades da matéria Interfaces e Games 2
+Repositório para o desenvolvimento das atividades da matéria Interfaces e Games 2 /n
 Gênero: JRPG 
 Estilo: Pixel Art 
 Plataforma: PC 
