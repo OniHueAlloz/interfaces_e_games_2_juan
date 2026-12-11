@@ -11,4 +11,4 @@ futuro do mundo. A escolha de pixel art é para remeter a JRPG’s antigos que e
 bases do gênero. O jogo é bastante simples, mas bem visual, por isso o filtro para daltonismo 
 é um recurso interessante. <br>
 Nome: Correntes Elementais <br>
-Paleta de Cores: Vermelho, Amarelo, Verde, Azul, Marrom 
+Paleta de Cores: Vermelho, Amarelo, Verde, Azul, Marrom, Vinho
