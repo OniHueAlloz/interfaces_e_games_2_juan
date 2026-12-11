@@ -11,4 +11,5 @@ futuro do mundo. A escolha de pixel art é para remeter a JRPG’s antigos que e
 bases do gênero. O jogo é bastante simples, mas bem visual, por isso o filtro para daltonismo 
 é um recurso interessante. <br>
 Nome: Correntes Elementais <br>
-Paleta de Cores: Vermelho, Amarelo, Verde, Azul, Marrom, Vinho
+Paleta de Cores: Vermelho, Amarelo, Verde, Azul, Marrom, Vinho <br><br>
+Obs: As imagens na pasta telas podem ter tamanhos ligeiramente diferentes do solicitado (1920 x 1080), pois são, na verdade, prints da tela. Por algum motivo que não consegui descobrir e nem resolver a função de Exportar do Figma estava perdendo muita qualidade, essa foi a solução que encontrei.
